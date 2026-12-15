@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="personal"
+    fetch="https://github.com/n0escape-exe" />
+  <remote name="vespera"
+    fetch="https://github.com/Motorola-Vespera" />
+
+  <project path="device/motorola/mumba"
+    name="device_motorola_mumba" remote="personal"
+    revision="17.0" />
+  <project path="device/motorola/sm6450-common"
+    name="device_motorola_sm6450-common" remote="vespera"
+    revision="17.0" />
+  <project path="vendor/motorola/mumba"
+    name="vendor_motorola_mumba" remote="vespera"
+    revision="17.0" />
+  <project path="vendor/motorola/sm6450-common"
+    name="vendor_motorola_sm6450-common" remote="vespera"
+    revision="17.0" />
+  <project path="vendor/motorola/mumba-motcamera"
+    name="vendor_motorola_mumba-motcamera" remote="vespera"
+    revision="17.0" />
+  <project path="hardware/motorola"
+    name="hardware_motorola-mumba" remote="vespera"
+    revision="17.0" />
+  <project path="hardware/dolby"
+    name="hardware_dolby-mumba" remote="vespera"
+    revision="17.0" />
+  <project path="packages/apps/GameBar"
+    name="packages_apps_GameBar" remote="vespera"
+    revision="16.0" />
+
+  <project path="kernel/motorola/sm6450"
+    name="android_kernel_motorola_sm6450" remote="vespera"
+    revision="lineage-24.0"
+    sync-s="true" />
+  <project path="kernel/motorola/sm6450-modules"
+    name="android_kernel_motorola_sm6450-modules" remote="vespera"
+    revision="lineage-24.0" />
+  <project path="kernel/motorola/sm6450-devicetrees"
+    name="android_kernel_motorola_sm6450-devicetrees" remote="vespera"
+    revision="lineage-24.0" />
+</manifest>
