@@ -15,5 +15,5 @@
 
     <!-- Nothing Camera & Dolby -->
     <project path="vendor/nothing/camera" name="vendor_nothing_camera" remote="sm7635-asteroid" revision="calcite-13000" />
-    <project path="hardware/dolby" name="hardware_dolby" remote="sm7635-asteroid" revision="yaap" />
+    <project path="hardware/dolby" name="hardware_dolby" remote="sm7635-asteroid" revision="seventeen-clean" />
 </manifest>
